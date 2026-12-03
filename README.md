@@ -35,7 +35,7 @@ GitHub Actions (daily, 04:30 UTC)
   ▼
 GitHub Pages: docs/index.html + app.js filter jobs.json in the browser (no server, no cookies)
 
-Feedback form ──POST──> Azure Function (feedback/) ──> Azure Table Storage, Frankfurt (private)
+Feedback form: switched off (the Azure backend in feedback/ was deleted on 2026-12-03)
 ```
 
 - **Only new ads cost anything, and by default only the ones this board is for.** The AI reads an ad once,
@@ -49,9 +49,10 @@ Feedback form ──POST──> Azure Function (feedback/) ──> Azure Table S
   "open at N locations".
 - The site shows the title, company, extracted facts and a link to the original ad; the ad text itself
   is not republished.
-- **Feedback** (questions, ideas, criticism, reports about a job ad) goes to a small Azure Function that
-  stores it privately in Table Storage: origin check, bot trap, 5 messages per visitor per day, no IP addresses
-  stored, messages deleted after 12 months. Setup: [feedback/SETUP.md](feedback/SETUP.md).
+- **Feedback** (questions, ideas, criticism, reports about a job ad) is **switched off** since 2026-10-10, and its
+  Azure resources were deleted on 2026-12-03. The code in `feedback/` is kept: a small Azure Function that
+  stored messages privately in Table Storage: origin check, bot trap, 5 messages per visitor per day, no IP addresses
+  stored, messages deleted after 12 months. Setting it up again: [feedback/SETUP.md](feedback/SETUP.md).
 
 ## Run it yourself
 

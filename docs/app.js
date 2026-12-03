@@ -11,7 +11,8 @@ const AREAS = ["hh", "around", "remote"];  // Hamburg itself / towns around it /
 // feedback form -> Azure Function (feedback/ in the repo; only accepts posts from the live domain).
 // Local runs use `func start --port 7079` instead. Empty = form hidden.
 // Switched off 2026-10-10 (no messages or alert sign-ups yet; the Function App costs money while it runs).
-// To bring both back: start hsj-feedback-emir and restore
+// The Azure resources (hsj-feedback-emir, storage, email) were deleted on 2026-12-03. To bring both back,
+// redeploy feedback/ (feedback/SETUP.md) and restore
 //   location.hostname === "localhost" ? "http://localhost:7079/api/feedback" : "https://hsj-feedback-emir.azurewebsites.net/api/feedback"
 const FEEDBACK_URL = "";
 const FB_KINDS = ["question", "idea", "criticism", "bug", "job", "employer", "other"];
