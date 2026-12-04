@@ -29,7 +29,7 @@ COMPANIES = [
     ("greenhouse", "mongodb", "MongoDB"),
     ("ashby", "statista", "Statista"),
     ("ashby", "enpal", "Enpal"),
-    ("greenhouse", "thoughtworks", "Thoughtworks"),  # moved off Ashby (404 since 2026-10)
+    ("ashby", "thoughtworks", "Thoughtworks"),  # back on Ashby 2026-12-04 (Greenhouse board 404)
     ("lever", "netlight", "Netlight"),
     ("personio", "1komma5grad", "1KOMMA5°"),
     ("personio", "bigpoint", "Bigpoint"),
