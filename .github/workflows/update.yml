@@ -45,4 +45,10 @@ jobs:
           git add docs/data/jobs.json
           git diff --cached --quiet && echo "no changes" && exit 0
           git commit -m "Update jobs $(date -u +%Y-%m-%d)"
-          git push
+          for i in 1 2 3 4 5; do
+            git pull --no-rebase -X ours origin main && git push origin main && exit 0
+            echo "Push attempt $i failed, retrying..."
+            sleep $((RANDOM % 10 + 5))
+          done
+          echo "::error::could not push after 5 attempts"
+          exit 1
